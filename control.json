@@ -1,8 +1,10 @@
 {
   "enabled": true,
-  "latest_version": 65,
-  "force_update": true,
+  "latest_version": 1,
+  "force_update": false,
   "update_url": "https://t.me/Mokhtar1337x",
-  "message": "تحديث جديد إجباري يا بطل"
-  
+  "message": "",
+  "notifications": [
+    {"text": "صلي على النبي", "url": "https://t.me/Mokhtar1337x", "date": "2026-12-26"}
+  ]
 }
