@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "latest_version": 65,
-  "force_update": false,
+  "force_update": true,
   "update_url": "",
   "message": ""
 }
