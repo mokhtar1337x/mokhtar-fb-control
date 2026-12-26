@@ -11,12 +11,12 @@
   },
   "official_signature_sha256": "d20fedd4f398f5a02a156186a1acdcd4b2005a6eeec0801f32b08a8c01a1e944",
   "notifications": [
-  {
-    "id": "salli-1",
-    "title": "Mokhtar Browser",
-    "text": "صلّي على النبي ﷺ",
-    "url": "https://mokhtar1337x.github.io/mokhtar-browser/"
-  }
-]
-
+    {
+      "id": "salli-1",
+      "title": "Mokhtar Browser",
+      "text": "صلّي على النبي ﷺ",
+      "url": "https://mokhtar1337x.github.io/mokhtar-browser/",
+      "date": "2026-12-26"
+    }
+  ]
 }
