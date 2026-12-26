@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "latest_version": 47,
+  "latest_version": 48,
   "force_update": true,
   "update_url": "https://mokhtar1337x.github.io/mokhtar-browser/",
   "message": "تحديث جديد يكسر الدنيا يا زعيم 🔥",
   "official_fingerprints": {
-    "47": [
-      "f871e9bcb698b9dfa727a65cb4c120601af3d68fe941fb3e6a22cde324e85152"
+    "48": [
+      "f07246ff70a4bf4f39d04f7f6b477cc5756f067d1cd7a7fe53027a5dbf8222d7"
     ]
   },
   "official_signature_sha256": "d20fedd4f398f5a02a156186a1acdcd4b2005a6eeec0801f32b08a8c01a1e944",
