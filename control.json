@@ -1,1 +1,14 @@
-{"enabled": false, "force_update": true, "latest_version": 36, "message": "تحديث جديد يكسر الدنيا يا زعيم 🔥", "notifications": [], "official_fingerprints": {"29": ["0b3d09d83efa53efb63f53cf5e6542936d1dc72dbef9126bac352ba4d6a39bfd", "68f2979c3ea63649c73cd85288624d49f06306cd3aef91353b20cc4ee6216cd1"], "30": ["06f5e3354cb3fca9eb328b0cde0112b3ad2a6d58fe86319b650a26992a2e5b26", "815a9db741202d94fe978d6b2fadf2f5e113d16b3266db56d15a8151bfd70887"], "31": ["34c26d95b0e9957f3c584c980c5685f514b394d21c0af57a5bd21314b34bb27c", "dca00f831e813431b2b2a09e252a4e78919251081f65d8fd27eccd11bdbc6064"], "32": ["8c478566e727ef763afd1b835535162c7b95559ca4029be5ab4968e8aa360794"], "33": ["cda6db10edc911f13f6082470c2dcf69ac4473651c4041a74370c7fa99174040"], "34": ["0272f4778687f8cebc1bc41b43ad5736b155ab76f0ed2fb06414f1b2f26cba7f"], "35": ["b4412d8f673beed42a70e4b90ddc98945539f746b8c6bf23c9b2f401328c2c01"], "36": ["b1c2f6944b0ff0c867c93d7fbcf5047b0b442d5218e4b77411ccebd8af258f6a"]}, "official_signature_sha256": "d20fedd4f398f5a02a156186a1acdcd4b2005a6eeec0801f32b08a8c01a1e944", "update_url": "mokhtar1337x.github.io/mokhtar-browser"}
+{
+  "enabled": true,
+  "latest_version": 36,
+  "force_update": true,
+  "update_url": "https://mokhtar1337x.github.io/mokhtar-browser/",
+  "message": "تحديث جديد يكسر الدنيا يا زعيم 🔥",
+  "official_fingerprints": {
+    "36": [
+      "b1c2f6944b0ff0c867c93d7fbcf5047b0b442d5218e4b77411ccebd8af258f6a"
+    ]
+  },
+  "official_signature_sha256": "d20fedd4f398f5a02a156186a1acdcd4b2005a6eeec0801f32b08a8c01a1e944",
+  "notifications": []
+}
