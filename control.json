@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "latest_version": 29,
+  "latest_version": 30,
   "force_update": true,
   "update_url": "https://t.me/Mokhtar1337x",
   "message": "تحديث جديد يكسر الدنيا يا زعيم 🔥",
@@ -8,6 +8,10 @@
     "29": [
       "0b3d09d83efa53efb63f53cf5e6542936d1dc72dbef9126bac352ba4d6a39bfd",
       "68f2979c3ea63649c73cd85288624d49f06306cd3aef91353b20cc4ee6216cd1"
+    ],
+    "30": [
+      "06f5e3354cb3fca9eb328b0cde0112b3ad2a6d58fe86319b650a26992a2e5b26",
+      "815a9db741202d94fe978d6b2fadf2f5e113d16b3266db56d15a8151bfd70887"
     ]
   },
   "official_signature_sha256": "d20fedd4f398f5a02a156186a1acdcd4b2005a6eeec0801f32b08a8c01a1e944",
